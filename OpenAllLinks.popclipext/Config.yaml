@@ -1,0 +1,45 @@
+# PopClip extension: Open All Links
+name:
+  en: Open All Links
+  ja: リンクをまとめて開く
+identifier: io.github.boxpistols.open-all-links
+description:
+  en: Open every link in the selected text as browser tabs, including links behind link text.
+  ja: 選択範囲のリンクを、リンク文字の裏にあるURLも含めてまとめてタブで開きます。
+popclip version: 6221
+icon: 'svg:<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6V4.5A1.5 1.5 0 0 1 11.5 3h8A1.5 1.5 0 0 1 21 4.5v8a1.5 1.5 0 0 1-1.5 1.5H18"/><path d="M6.5 9.5V8A1.5 1.5 0 0 1 8 6.5h8A1.5 1.5 0 0 1 17.5 8v8a1.5 1.5 0 0 1-1.5 1.5h-1.5"/><rect x="3" y="10" width="11" height="11" rx="1.5"/><path d="M6.5 17.5l4-4M7.5 13.5h3v3"/></svg>'
+capture html: true
+javascript file: open-all-links.js
+options:
+  - identifier: browser
+    type: multiple
+    label:
+      en: Open in
+      ja: 開くブラウザ
+    values: [default, com.google.Chrome, com.apple.Safari, company.thebrowser.Browser, com.microsoft.edgemac, com.brave.Browser, org.mozilla.firefox]
+    valueLabels:
+      - en: Default browser
+        ja: 既定のブラウザ
+      - Google Chrome
+      - Safari
+      - Arc
+      - Microsoft Edge
+      - Brave
+      - Firefox
+    defaultValue: default
+  - identifier: maxLinks
+    type: multiple
+    label:
+      en: Maximum links
+      ja: 一度に開く上限
+    values: ["10", "20", "30", "50"]
+    defaultValue: "30"
+  - identifier: skipDomains
+    type: string
+    label:
+      en: Skip domains
+      ja: 開かないドメイン
+    description:
+      en: Comma-separated, e.g. claude.ai, example.com
+      ja: カンマ区切り（例：claude.ai, example.com）
+    defaultValue: ""
