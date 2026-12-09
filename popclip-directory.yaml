@@ -1,0 +1,5 @@
+# Opts this repository in to the PopClip Extensions Directory.
+# https://www.popclip.app/extensions/submit
+include:
+  - OpenAllLinks.popclipext
+versionPrefix: v
