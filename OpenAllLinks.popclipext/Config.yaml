@@ -7,6 +7,7 @@ description:
   en: Open every link in the selected text as browser tabs, including links behind link text.
   ja: 選択範囲のリンクを、リンク文字の裏にあるURLも含めてまとめてタブで開きます。
 popclip version: 6221
+keywords: links urls tabs open all browser batch
 icon: 'svg:<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6V4.5A1.5 1.5 0 0 1 11.5 3h8A1.5 1.5 0 0 1 21 4.5v8a1.5 1.5 0 0 1-1.5 1.5H18"/><path d="M6.5 9.5V8A1.5 1.5 0 0 1 8 6.5h8A1.5 1.5 0 0 1 17.5 8v8a1.5 1.5 0 0 1-1.5 1.5h-1.5"/><rect x="3" y="10" width="11" height="11" rx="1.5"/><path d="M6.5 17.5l4-4M7.5 13.5h3v3"/></svg>'
 capture html: true
 javascript file: open-all-links.js
