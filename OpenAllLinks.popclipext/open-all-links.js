@@ -8,14 +8,24 @@ function decodeEntities(s) {
     .replace(/&#x0*26;/gi, "&");
 }
 
+// Normalize so that the same page is opened once, even when it appears
+// as "https://example.com" in the text and "https://example.com/" in a link.
+function normalize(u) {
+  try {
+    return new URL(u).href;
+  } catch (e) {
+    return u;
+  }
+}
+
 function collectUrls(input) {
   const urls = new Set();
   // 1) URLs behind link text (href in the selected HTML)
   const html = input.html || "";
   const re = /href\s*=\s*(["'])(https?:\/\/[^"']+)\1/gi;
-  for (const m of html.matchAll(re)) urls.add(decodeEntities(m[2]).trim());
+  for (const m of html.matchAll(re)) urls.add(normalize(decodeEntities(m[2]).trim()));
   // 2) URLs written directly in the text
-  for (const u of input.data.urls) urls.add(String(u).trim());
+  for (const u of input.data.urls) urls.add(normalize(String(u).trim()));
   return [...urls].filter((u) => /^https?:\/\//i.test(u));
 }
 
