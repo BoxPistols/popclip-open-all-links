@@ -13,3 +13,15 @@ Unlike PopClip's built-in *Open Link* action, this extension also reads the HTML
 - **Open in** — the default browser, or a specific browser.
 - **Maximum links** — the action does nothing and shows the count if the selection has more links than this (10, 20, 30 or 50).
 - **Skip domains** — comma-separated domains to ignore, such as `claude.ai, example.com`. Subdomains are included.
+
+## Privacy
+
+The extension does not send the selected text anywhere. It only asks the browser to open the URLs found in the selection.
+
+## Requirements
+
+PopClip 2026.8.1 or later.
+
+## Changelog
+
+- 1.0 — First release.
