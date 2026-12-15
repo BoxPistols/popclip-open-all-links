@@ -23,7 +23,7 @@ Hold Shift while clicking to open the tabs in the background.
 
 ---
 
-### Scene 1: Reference docs (link text only)
+## Scene 1: Reference docs (link text only)
 Docs I used while researching the frontend stack.
 - [React documentation](https://react.dev/)
 - [MUI components](https://mui.com/)
@@ -31,10 +31,10 @@ Docs I used while researching the frontend stack.
 - [Get started with Storybook](https://storybook.js.org/)
 - [Vite guide](https://vite.dev/)
 
-### Scene 2: Plain URLs mixed with link text
+## Scene 2: Plain URLs mixed with link text
 For URL handling see https://developer.mozilla.org/en-US/docs/Web/API/URL, and for layout I followed the [Next.js docs](https://nextjs.org/docs). Performance follows the guidance at https://web.dev/.
 
-### Scene 3: Duplicates and an email link
+## Scene 3: Duplicates and an email link
 - [React](https://react.dev/)
 - [MUI](https://mui.com/)
 - [React (again)](https://react.dev/)
@@ -43,20 +43,20 @@ For URL handling see https://developer.mozilla.org/en-US/docs/Web/API/URL, and f
 - [Contact](mailto:hello@example.com)
 - [Author on GitHub](https://github.com/BoxPistols)
 
-### Scene 4: Includes a skipped domain
+## Scene 4: Includes a skipped domain
 - [Internal page (should not open)](https://www.example.com/internal)
 - [MDN](https://developer.mozilla.org/)
 - [Author on Zenn](https://zenn.dev/ait)
 
-### Scene 5: 12 links, over the limit
+## Scene 5: 12 links, over the limit
 [React](https://react.dev/) / [MUI](https://mui.com/) / [TypeScript](https://www.typescriptlang.org/) / [Storybook](https://storybook.js.org/) / [Vite](https://vite.dev/) / [Next.js](https://nextjs.org/) / [MDN](https://developer.mozilla.org/) / [web.dev](https://web.dev/) / [WAI](https://www.w3.org/WAI/) / [PopClip](https://www.popclip.app/) / [GitHub](https://github.com/BoxPistols) / [Zenn](https://zenn.dev/ait)
 
-### Scene 6: No links
+## Scene 6: No links
 This paragraph has no links. Selecting it and running the action opens nothing.
 
-### Scene 7: URLs with query strings
+## Scene 7: URLs with query strings
 - [Search MDN for URLSearchParams](https://developer.mozilla.org/en-US/search?q=URLSearchParams&locale=en-US)
 - [Search GitHub for popclip](https://github.com/search?q=popclip&type=repositories)
 
-### Scene 8: Same URL as text and as a link
+## Scene 8: Same URL as text and as a link
 The official site is https://www.popclip.app/ — you can also open it from [the PopClip website](https://www.popclip.app/).
