@@ -1,7 +1,7 @@
 # Open All Links — Test File
 
 Open this file in a Markdown preview that renders links (VS Code preview, Typora, Obsidian, etc.), select a scene, and run Open All Links from PopClip.
-To test in Claude Code Desktop, ask it to output the scenes below as-is, then select its reply.
+To test in Claude Code Desktop, ask it to output the scenes below as-is, then select one scene of its reply at a time. Selecting the whole reply counts the links of every scene, so the expected results below will not match.
 
 Settings before testing (PopClip > Actions > Open All Links > gear icon)
 - Open in: Default browser

@@ -1,6 +1,6 @@
 # Open All Links — Demo Setup for Claude Code Desktop
 
-Paste the prompt below into a new conversation in Claude Code Desktop. The reply will contain a set of links behind link text. Select the reply and run Open All Links.
+Paste the prompt below into a new conversation in Claude Code Desktop. The reply will contain a set of links behind link text. Select one scene at a time (the lines under one Scene heading) and run Open All Links. Selecting the whole reply counts the links of every scene, so Scene 5 would not show "12 links (limit 10)".
 
 Recording tips
 - Start a new conversation so no earlier history shows on screen
